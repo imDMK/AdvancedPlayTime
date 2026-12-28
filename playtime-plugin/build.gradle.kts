@@ -4,7 +4,7 @@ plugins {
     `playtime-shadow`
     `playtime-spigot-compat`
 
-    id("xyz.jpenilla.run-paper") version "3.1.0"
+    id("xyz.jpenilla.run-paper") version "3.2.0"
 }
 
 dependencies {
